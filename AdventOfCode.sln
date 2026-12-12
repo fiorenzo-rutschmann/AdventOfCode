@@ -1,11 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.0.11222.15 d18.0
+VisualStudioVersion = 18.0.11222.15
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode2024", "AdventOfCode\AdventOfCode2024.csproj", "{DA30D071-413B-4430-BD13-84FC17E8B072}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode2025", "AdventOfCode2025\AdventOfCode2025.csproj", "{4EB2F23C-79A0-4650-85D1-8E21597FFDB4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode2026", "AdventOfCode2026\AdventOfCode2026.csproj", "{84E9D6DF-5BF4-44FE-9081-CA8508DF7D17}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +23,10 @@ Global
 		{4EB2F23C-79A0-4650-85D1-8E21597FFDB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4EB2F23C-79A0-4650-85D1-8E21597FFDB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4EB2F23C-79A0-4650-85D1-8E21597FFDB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{84E9D6DF-5BF4-44FE-9081-CA8508DF7D17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84E9D6DF-5BF4-44FE-9081-CA8508DF7D17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84E9D6DF-5BF4-44FE-9081-CA8508DF7D17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84E9D6DF-5BF4-44FE-9081-CA8508DF7D17}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
