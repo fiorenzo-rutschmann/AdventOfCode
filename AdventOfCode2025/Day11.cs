@@ -1,7 +1,6 @@
 ﻿using Microsoft.VisualStudio.TestPlatform.Common.ExtensionFramework;
 using Microsoft.VisualStudio.TestPlatform.ObjectModel.DataCollection;
 using System.ComponentModel;
-using Xunit.Abstractions;
 
 namespace AdventOfCode2025;
 

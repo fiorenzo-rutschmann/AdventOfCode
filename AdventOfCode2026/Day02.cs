@@ -1,6 +1,4 @@
-﻿using Xunit.Abstractions;
-
-namespace AdventOfCode2026;
+﻿namespace AdventOfCode2026;
 
 public class Day02(ITestOutputHelper output)
 {

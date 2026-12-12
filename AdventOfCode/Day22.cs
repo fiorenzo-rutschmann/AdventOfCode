@@ -1,7 +1,6 @@
 ﻿using Microsoft.VisualStudio.TestPlatform.TestHost;
 using System.Collections.Generic;
 using System.Diagnostics.Metrics;
-using Xunit.Abstractions;
 
 namespace AdventOfCode
 {
