@@ -1,12 +1,14 @@
-﻿namespace AdventOfCode2026;
+﻿using Microsoft.VisualStudio.TestPlatform.CrossPlatEngine.DataCollection;
 
-public class Day04(ITestOutputHelper output)
+namespace AdventOfCode2026;
+
+public class Day03(ITestOutputHelper output)
 {
     [Theory]
-    [InlineData("./test/day4_1.txt", 1)]
-    [InlineData("./test/day4_2.txt", 2)]
-    [InlineData("./test/day4.txt", 30)]
-    [InlineData("./input/day4.txt", 3397)]
+    [InlineData("./test/day3_1.txt", 1)]
+    [InlineData("./test/day3_2.txt", 2)]
+    [InlineData("./test/day3.txt", 30)]
+    [InlineData("./input/day3.txt", 3397)]
     public void Part1(string input, long expected)
     {
         long result = 0;
@@ -63,14 +65,14 @@ public class Day04(ITestOutputHelper output)
 
 
     [Theory]
-    [InlineData("./input/day4.txt", 2467)]
-    [InlineData("./test/day4.txt", 50)]
-    [InlineData("./test/day4_1.txt", 1)]
-    [InlineData("./test/day4_r1.txt", 1)]
-    [InlineData("./test/day4_r2.txt", 1)]
-    [InlineData("./test/day4_r3.txt", 6)]
-    [InlineData("./test/day4_r4.txt", 5)]
-    [InlineData("./test/day4_r5.txt", 196)]
+    [InlineData("./input/day3.txt", 2467)]
+    [InlineData("./test/day3.txt", 50)]
+    [InlineData("./test/day3_1.txt", 1)]
+    [InlineData("./test/day3_r1.txt", 1)]
+    [InlineData("./test/day3_r2.txt", 1)]
+    [InlineData("./test/day3_r3.txt", 6)]
+    [InlineData("./test/day3_r4.txt", 5)]
+    [InlineData("./test/day3_r5.txt", 196)]
     public void Part2(string input, long expected)
     {
         long result = 0;
